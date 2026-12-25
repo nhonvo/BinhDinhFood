@@ -1,0 +1,24 @@
+{
+  "name": "BinhDinhFood (.NET 10)",
+  "image": "mcr.microsoft.com/devcontainers/dotnet:10.0",
+  "runArgs": [
+    "--network=dev-shared-net"
+  ],
+  "remoteEnv": {
+    "ASPNETCORE_ENVIRONMENT": "Development",
+    "DATABASE_URL": "postgresql://postgres:dev_postgres_password@dev-tools-postgres:5432/postgres",
+    "ConnectionStrings__DefaultConnection": "Host=dev-tools-postgres;Port=5432;Database=postgres;Username=postgres;Password=dev_postgres_password",
+    "REDIS_URL": "redis://dev-tools-redis:6379"
+  },
+  "postCreateCommand": "dotnet restore",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-dotnettools.csdevkit"
+      ]
+    }
+  },
+  "forwardPorts": [
+    5030
+  ]
+}

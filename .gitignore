@@ -613,3 +613,9 @@ $RECYCLE.BIN/
 # End of https://www.toptal.com/developers/gitignore/api/visualstudio,csharp,dotnetcore,windows
 # agyreview audit reports
 doc/audit/
+
+# DevTools Studio standard env & backup guard
+.env
+.env.local
+!.env.example
+*.bak
